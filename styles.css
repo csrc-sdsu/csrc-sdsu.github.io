@@ -1059,3 +1059,28 @@ footer {
         gap: 25px;
     }
 }
+.mole-impact-section {
+  width: 100%;
+  margin: 2.5rem 0 2rem;
+}
+
+.mole-impact-frame {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.mole-impact-frame iframe {
+  display: block;
+  width: 100% !important;
+  height: 380px !important;
+  min-height: 380px !important;
+  border: 0;
+  border-radius: 12px;
+}
+@media (max-width: 700px) {
+  .mole-impact-frame iframe {
+    height: 1150px !important;
+    min-height: 1150px !important;
+  }
+}
