@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOLE OSE Learning Pathways</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero">
+        <p class="eyebrow">MOLE OSE · LOCAL OAUTH PROOF OF CONCEPT</p>
+        <h1>MOLE Learning and Participation Pathways</h1>
+        <p class="intro">
+          Sign in with GitHub to access the learning pathway demo. This local
+          prototype does not store passwords or use a database.
+        </p>
+        <div id="status" class="status" role="status"></div>
+        <div class="actions">
+          <a id="login-button" class="button github-button" href="/auth/github">
+            <span class="github-mark">GH</span>
+            Sign in with GitHub
+          </a>
+          <button id="logout-button" class="button secondary" hidden>
+            Sign out
+          </button>
+        </div>
+      </section>
+
+      <section id="profile-panel" class="profile-panel" hidden>
+        <div class="profile-heading">
+          <img id="avatar" class="avatar" alt="GitHub profile avatar" />
+          <div>
+            <p class="eyebrow">AUTHENTICATED USER</p>
+            <h2 id="display-name"></h2>
+            <p id="username" class="muted"></p>
+          </div>
+        </div>
+        <dl class="profile-data">
+          <div>
+            <dt>GitHub user ID</dt>
+            <dd id="github-id"></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd id="email"></dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="pathways-panel" class="pathways-panel" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">PATHWAYS DEMO</p>
+          <h2>Choose where to begin</h2>
+          <p class="muted">Progress persistence will be added in a later phase.</p>
+        </div>
+        <div class="pathway-grid">
+          <article class="pathway beginner">
+            <span class="level">01 · BEGINNER</span>
+            <h3>First successful run</h3>
+            <p>Introduction, installation, and basic 1D examples.</p>
+            <button class="pathway-button" data-level="Beginner">Open pathway</button>
+          </article>
+          <article class="pathway intermediate">
+            <span class="level">02 · INTERMEDIATE</span>
+            <h3>Modify and compare</h3>
+            <p>Operators, boundary conditions, and time integrators.</p>
+            <button class="pathway-button" data-level="Intermediate">Open pathway</button>
+          </article>
+          <article class="pathway advanced">
+            <span class="level">03 · ADVANCED</span>
+            <h3>Analyze and extend</h3>
+            <p>Non-uniform grids, multidimensional problems, and research topics.</p>
+            <button class="pathway-button" data-level="Advanced">Open pathway</button>
+          </article>
+        </div>
+      </section>
+
+      <footer>
+        <span>MOLE OSE local demonstration</span>
+        <a href="/health" target="_blank" rel="noreferrer">Health check</a>
+      </footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

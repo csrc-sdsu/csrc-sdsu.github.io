@@ -1,0 +1,55 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #14213d;
+  background: #f7f9fc;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: #f7f9fc; }
+.page-shell { width: min(1120px, calc(100% - 40px)); margin: 0 auto; padding: 56px 0 32px; }
+.hero { max-width: 760px; }
+.eyebrow, .level { margin: 0; color: #55708f; font-size: .76rem; font-weight: 800; letter-spacing: .12em; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { max-width: 780px; margin: 14px 0 16px; font-size: clamp(2.25rem, 6vw, 4.35rem); line-height: .98; letter-spacing: -.055em; }
+h2 { margin: 8px 0; font-size: 2rem; letter-spacing: -.035em; }
+h3 { margin: 16px 0 8px; font-size: 1.45rem; }
+.intro { max-width: 680px; color: #50627a; font-size: 1.12rem; line-height: 1.6; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.button, .pathway-button { border: 0; border-radius: 10px; cursor: pointer; font: inherit; font-weight: 750; text-decoration: none; transition: transform 160ms ease, box-shadow 160ms ease; }
+.button:hover, .pathway-button:hover { transform: translateY(-2px); }
+.github-button { display: inline-flex; align-items: center; gap: 10px; padding: 14px 18px; color: white; background: #10233f; box-shadow: 0 8px 20px rgba(16, 35, 63, .18); }
+.github-mark { display: grid; width: 28px; height: 28px; place-items: center; border-radius: 50%; color: #10233f; background: #8de0d1; font-size: .67rem; }
+.secondary { padding: 12px 17px; color: #10233f; background: #e6edf5; }
+.status { min-height: 24px; margin-top: 22px; color: #66778d; font-weight: 650; }
+.status.success { color: #147b6b; }
+.status.error { color: #a44737; }
+.profile-panel, .pathways-panel { margin-top: 42px; padding: 28px; border: 1px solid #d9e2ee; border-radius: 20px; background: white; box-shadow: 0 18px 50px rgba(16, 35, 63, .07); }
+.profile-heading { display: flex; align-items: center; gap: 16px; }
+.avatar { width: 68px; height: 68px; border-radius: 50%; }
+.profile-heading h2 { margin-bottom: 2px; }
+.muted { color: #66778d; }
+.profile-data { display: flex; flex-wrap: wrap; gap: 28px; margin: 26px 0 0; padding-top: 22px; border-top: 1px solid #e6edf5; }
+.profile-data div { min-width: 200px; }
+dt { color: #55708f; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+dd { margin: 5px 0 0; font-weight: 700; }
+.section-heading { margin-bottom: 22px; }
+.pathway-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pathway { min-height: 230px; padding: 22px; border-radius: 16px; color: #10233f; }
+.pathway p { min-height: 48px; color: #50627a; line-height: 1.45; }
+.beginner { background: #e8f4f8; }
+.beginner .level, .beginner .pathway-button { color: #227c9d; }
+.intermediate { background: #e7f5f1; }
+.intermediate .level, .intermediate .pathway-button { color: #188977; }
+.advanced { background: #f0ecfa; }
+.advanced .level, .advanced .pathway-button { color: #6b5ca5; }
+.pathway-button { padding: 0; background: transparent; }
+footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 28px; color: #8291a3; font-size: .85rem; }
+footer a { color: #55708f; }
+[hidden] { display: none !important; }
+
+@media (max-width: 760px) {
+  .page-shell { width: min(100% - 28px, 640px); padding-top: 32px; }
+  .pathway-grid { grid-template-columns: 1fr; }
+  .profile-panel, .pathways-panel { padding: 20px; }
+}
